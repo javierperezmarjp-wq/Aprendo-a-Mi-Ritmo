@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aprendo a mi ritmo</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background: #f0f6ff;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(90deg, #00aaff, #0099cc);
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      font-weight: 700;
+    }
+    header p {
+      margin: 0.5rem 0 0;
+      font-size: 1.2rem;
+    }
+    nav {
+      background: #0077aa;
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      padding: 0.8rem;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      transition: background 0.3s;
+    }
+    nav a:hover {
+      background: #00bbff;
+    }
+    section {
+      padding: 3rem 10%;
+    }
+    h2 {
+      text-align: center;
+      color: #0077aa;
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+    }
+    .intro {
+      background: #eaf7ff;
+      border-radius: 12px;
+      padding: 2rem;
+      line-height: 1.6;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .card h3 {
+      color: #0077aa;
+      margin-top: 0;
+    }
+    .button {
+      display: inline-block;
+      background: #00aaff;
+      color: white;
+      padding: 0.7rem 1.3rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 1rem;
+    }
+    .button:hover {
+      background: #0099cc;
+    }
+    footer {
+      background: #004466;
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.9rem;
+    }
+    @media (max-width: 600px) {
+      header h1 { font-size: 2rem; }
+      nav { flex-wrap: wrap; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Aprendo a mi ritmo</h1>
+    <p>Un espacio interactivo para aprender de forma divertida y a tu propio ritmo</p>
+  </header>
+
+  <nav>
+    <a href="#sobre">Sobre el proyecto</a>
+    <a href="#recursos">Recursos</a>
+    <a href="#objetivos">Objetivos</a>
+    <a href="#equipo">Equipo</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="sobre">
+    <h2>Sobre el proyecto</h2>
+    <div class="intro">
+      <p><strong>Institución Educativa Escuela Normal Superior de Montería</strong><br>
+      DANE No. 123001000157 — NIT: 812002135-0<br>
+      Montería, Córdoba — Colombia</p>
+
+      <p><strong>Introducción:</strong><br>
+      El proyecto <em>“Aprendo a mi ritmo”</em> surge como una propuesta educativa que busca apoyar a los estudiantes que presentan dificultades académicas mediante un sitio web interactivo. Muchos alumnos requieren refuerzo en áreas como matemáticas, lectura, escritura y comprensión, y no siempre encuentran herramientas adaptadas a su ritmo de aprendizaje. Por esta razón, se ha creado este espacio donde los estudiantes pueden aprender mediante guías, videos, infografías, cómics y juegos.</p>
+
+      <p><strong>Planteamiento del problema:</strong><br>
+      En las instituciones educativas es común encontrar estudiantes con dificultades académicas en áreas fundamentales. Esto se debe a factores como el ritmo de aprendizaje, carencia de materiales adecuados o desmotivación. Los métodos tradicionales no siempre logran responder a estas necesidades, generando desigualdades. Por ello, se propone un sitio web con actividades interactivas y recursos accesibles que fortalezcan el aprendizaje de forma diferente y atractiva.</p>
+
+      <p><strong>Justificación:</strong><br>
+      Resolver esta situación es fundamental para garantizar que todos los estudiantes tengan las mismas oportunidades para aprender y desarrollarse. El uso de una plataforma digital permite ofrecer apoyo adicional, fomentar la motivación y convertir el aprendizaje en un proceso entretenido, dinámico y accesible para todos.</p>
+    </div>
+  </section>
+
+  <section id="recursos">
+    <h2>Recursos Educativos</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Matemáticas</h3>
+        <p>Refuerza tus habilidades con guías interactivas, ejercicios y juegos que te ayudarán a comprender mejor los números y las operaciones.</p>
+        <a href="#" class="button">Explorar</a>
+      </div>
+      <div class="card">
+        <h3>Lectura y Escritura</h3>
+        <p>Mejora tu comprensión lectora y expresión escrita con videos, cuentos y cómics educativos adaptados a tu nivel.</p>
+        <a href="#" class="button">Ver recursos</a>
+      </div>
+      <div class="card">
+        <h3>Comprensión de Textos</h3>
+        <p>Practica la lectura comprensiva a través de infografías, historias cortas y actividades que fortalecen tu capacidad de análisis.</p>
+        <a href="#" class="button">Aprender más</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="objetivos">
+    <h2>Objetivos del Proyecto</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>🎯 Objetivo General</h3>
+        <p>Diseñar un sitio web interactivo que ofrezca actividades y recursos académicos adaptados a los estudiantes con dificultades de aprendizaje, fomentando la motivación, la autonomía y la mejora en su desempeño escolar.</p>
+      </div>
+      <div class="card">
+        <h3>📘 Objetivos Específicos</h3>
+        <ul>
+          <li>Identificar las principales áreas en las que los estudiantes presentan dificultades académicas.</li>
+          <li>Diseñar recursos digitales interactivos (juegos, guías, videos) que fortalezcan dichas áreas.</li>
+          <li>Motivar a los estudiantes a aprender de forma dinámica mediante el uso de la tecnología.</li>
+          <li>Facilitar un espacio accesible para docentes y padres que acompañen el aprendizaje.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="equipo">
+    <h2>Equipo del Proyecto</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Integrantes</h3>
+        <p>María Claudia Ramos Luna<br>Juan Sebastián Miranda Arrieta</p>
+        <p><strong>Grado:</strong> 10-3</p>
+      </div>
+      <div class="card">
+        <h3>Docente</h3>
+        <p>Aureliano Peñata</p>
+        <p><strong>Asignatura:</strong> Tecnología</p>
+        <p><strong>Fecha:</strong> 02 de Octubre del 2025</p>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contacto">
+    <p><strong>Institución Educativa Escuela Normal Superior de Montería</strong><br>
+    Ciencia, liderazgo y formación<br>
+    Con renovación de acreditación de calidad según resolución N° 001443 del 7 de febrero de 2019 del MEN</p>
+    <p>&copy; 2025 Aprendo a mi ritmo — Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
